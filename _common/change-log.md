@@ -124,8 +124,8 @@ tools:
     license: Apache-2.0
     category: OpenAPI diff
   - name: Optic
-    url: https://www.useoptic.com/
-    category: API diff and governance
+    url: https://github.com/opticdev/optic
+    category: API diff and governance (archived January 2026, no longer maintained)
 
 metrics:
   - name: releases_per_quarter

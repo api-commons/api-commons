@@ -140,7 +140,7 @@ tools:
   - name: optic
     url: https://github.com/opticdev/optic
     license: MIT
-    category: Change tracking
+    category: Change tracking (archived January 2026, no longer maintained)
   - name: semver (npm)
     url: https://github.com/npm/node-semver
     license: ISC
